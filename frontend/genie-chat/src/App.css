@@ -1,0 +1,2188 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #24352c;
+  background: #faf9f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  background: #faf9f5;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  width: 265px;
+  background: #173c2c;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 38px;
+}
+
+.brand-icon {
+  font-size: 29px;
+}
+
+.brand h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.brand h2 span {
+  color: #f6a64b;
+}
+
+.new-chat {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #6a8978;
+  border-radius: 12px;
+  background: #254d3a;
+  color: white;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.new-chat:hover {
+  background: #35664a;
+}
+
+.sidebar-section {
+  margin-top: 42px;
+}
+
+.sidebar-section > p {
+  font-size: 11px;
+  color: #a6b9aa;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 18px;
+}
+
+.sidebar-link {
+  padding: 13px 12px;
+  border-radius: 10px;
+  color: #e0e9e1;
+  font-size: 14px;
+  margin-bottom: 7px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sidebar-link:hover {
+  background: #315840;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 25px;
+  border-top: 1px solid #42604d;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  background: #f4a34b;
+  color: #173c2c;
+  border-radius: 50%;
+  font-weight: 800;
+}
+
+.profile strong,
+.profile small {
+  display: block;
+}
+
+.profile strong {
+  font-size: 13px;
+}
+
+.profile small {
+  color: #bdcbbf;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.topbar {
+  height: 76px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ecebe4;
+  background: rgba(255,255,255,0.75);
+}
+
+.topbar > div {
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  font-weight: 800;
+  color: #617267;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #40b779;
+  margin-right: 8px;
+}
+
+.cart-button {
+  background: white;
+  border: 1px solid #e7e5dc;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 600;
+  color: #294536;
+}
+
+.cart-button span {
+  background: #f6a64b;
+  border-radius: 50%;
+  padding: 3px 7px;
+  margin-left: 5px;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+  max-width: 850px;
+  margin: 65px auto;
+  padding: 0 25px 50px;
+  text-align: center;
+}
+
+.welcome-badge {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 30px;
+  background: #f5ead9;
+  color: #b46c25;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+
+.welcome h1 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(38px, 5vw, 61px);
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -2.5px;
+  color: #203b2d;
+}
+
+.welcome h1 span {
+  color: #e88b38;
+}
+
+.welcome > p {
+  max-width: 610px;
+  margin: 20px auto 35px;
+  color: #778078;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* CHAT MESSAGE */
+
+.genie-avatar {
+  width: 65px;
+  height: 65px;
+  border-radius: 22px;
+  background: #f5e8d5;
+  display: grid;
+  place-items: center;
+  font-size: 34px;
+  margin: 0 auto 15px;
+  box-shadow: 0 5px 20px rgba(60,50,20,0.07);
+}
+
+.chat-message {
+  background: white;
+  border: 1px solid #eeece4;
+  border-radius: 16px;
+  padding: 22px;
+  max-width: 560px;
+  margin: 0 auto 35px;
+  box-shadow: 0 8px 30px rgba(35,55,40,0.04);
+}
+
+.chat-message strong {
+  color: #294c37;
+  font-size: 15px;
+}
+
+.chat-message p {
+  color: #788178;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-top: 8px;
+}
+
+/* SUGGESTIONS */
+
+.suggestions {
+  margin: 30px auto;
+}
+
+.suggestions h3 {
+  font-size: 11px;
+  letter-spacing: 1.6px;
+  color: #92978e;
+  margin-bottom: 17px;
+}
+
+.suggestion-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.suggestion-list button {
+  background: white;
+  border: 1px solid #e8e6dc;
+  border-radius: 30px;
+  padding: 11px 17px;
+  font-size: 12px;
+  color: #435548;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.suggestion-list button:hover {
+  background: #edf4eb;
+  border-color: #6e9976;
+  transform: translateY(-2px);
+}
+
+/* INPUT */
+
+.input-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 650px;
+  margin: 35px auto 15px;
+  background: white;
+  border: 1px solid #e3e4d9;
+  border-radius: 16px;
+  padding: 9px 10px 9px 20px;
+  box-shadow: 0 8px 25px rgba(35,55,40,0.06);
+}
+
+.input-area:focus-within {
+  border-color: #75a17b;
+  box-shadow: 0 0 0 3px rgba(90,140,95,0.10);
+}
+
+.input-area input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 12px 0;
+  color: #263e30;
+  font-size: 14px;
+}
+
+.input-area input::placeholder {
+  color: #a4aaa2;
+}
+
+.input-area button {
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 12px;
+  background: #e88b38;
+  color: white;
+  font-size: 23px;
+  transition: 0.2s;
+}
+
+.input-area button:hover {
+  background: #d87926;
+  transform: scale(1.04);
+}
+
+.disclaimer {
+  color: #9a9e94;
+  font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 760px) {
+  .sidebar {
+    width: 75px;
+    padding: 22px 10px;
+    align-items: center;
+  }
+
+  .brand {
+    justify-content: center;
+    margin-bottom: 30px;
+  }
+
+  .brand h2,
+  .new-chat,
+  .sidebar-section > p,
+  .sidebar-link,
+  .profile > div:last-child {
+    display: none;
+  }
+
+  .sidebar-section {
+    margin-top: 10px;
+  }
+
+  .profile {
+    justify-content: center;
+  }
+
+  .topbar {
+    padding: 0 18px;
+  }
+
+  .welcome {
+    margin: 45px auto;
+    padding: 0 18px 30px;
+  }
+
+  .welcome h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .suggestion-list button {
+    font-size: 11px;
+  }
+}
+
+/* CONVERSATION */
+
+.conversation {
+  max-width: 650px;
+  margin: 25px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+}
+
+.message-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.message-row.user {
+  justify-content: flex-end;
+}
+
+.message-row.genie {
+  justify-content: flex-start;
+}
+
+.message-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 13px;
+  background: #f5e8d5;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.message-bubble {
+  max-width: 82%;
+  padding: 14px 17px;
+  border-radius: 15px;
+  background: white;
+  border: 1px solid #eeece4;
+  box-shadow: 0 4px 15px rgba(35,55,40,0.04);
+}
+
+.message-row.user .message-bubble {
+  background: #eaf2e9;
+  border-color: #dce9da;
+}
+
+.message-bubble small {
+  display: block;
+  color: #849087;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.message-bubble p {
+  color: #394c40;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+/* ==================================
+   TWIGGYGENIE CHECKOUT
+================================== */
+
+.checkout-panel {
+  width: 100%;
+  max-width: 760px;
+  margin: 24px auto;
+  padding: 26px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  text-align: left;
+}
+
+.checkout-panel h2 {
+  font-size: 25px;
+  color: #172b22;
+  margin-bottom: 8px;
+}
+
+.checkout-panel h3 {
+  color: #253c30;
+  margin: 22px 0 12px;
+}
+
+.checkout-panel > p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.checkout-restaurant {
+  padding: 16px;
+  margin: 16px 0;
+  background: #f8faf9;
+  border: 1px solid #e5ebe7;
+  border-radius: 12px;
+}
+
+.checkout-restaurant h3 {
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.checkout-restaurant p {
+  color: #475569;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.checkout-total {
+  background: #f0f7f2;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 20px 0;
+}
+
+.checkout-total p {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  color: #475569;
+}
+
+.checkout-total h3 {
+  border-top: 1px solid #d3e3d7;
+  padding-top: 14px;
+  margin-bottom: 0;
+  color: #167344;
+  font-size: 19px;
+}
+
+.checkout-panel > input {
+  width: 100%;
+  padding: 13px 14px;
+  margin: 7px 0;
+  border: 1px solid #d7dfda;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.checkout-panel > input:focus {
+  border-color: #218653;
+  box-shadow: 0 0 0 3px rgba(33, 134, 83, 0.1);
+}
+
+.checkout-panel label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0;
+  color: #334155;
+}
+
+.checkout-panel label input {
+  width: auto;
+}
+
+.confirm-order-button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #16834b;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.confirm-order-button:hover:not(:disabled) {
+  background: #11683b;
+}
+
+.confirm-order-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.checkout-panel button:not(.confirm-order-button) {
+  padding: 12px 18px;
+  border: 1px solid #d5ded8;
+  border-radius: 9px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .checkout-panel {
+    padding: 16px;
+    margin: 15px auto;
+  }
+
+  .checkout-panel h2 {
+    font-size: 21px;
+  }
+
+  .checkout-total h3 {
+    font-size: 17px;
+  }
+}
+/* Voice chatbot buttons */
+.voice-button {
+  background: #fff0e6;
+  color: #e87532;
+  border: 1px solid #f2c4a5;
+  border-radius: 12px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+.voice-button:hover:not(:disabled) {
+  background: #ffe1cc;
+  transform: scale(1.04);
+}
+
+.voice-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.speak-button {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 12px;
+  background: #fff0e6;
+  color: #d96b2b;
+  border: 1px solid #f2c4a5;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.speak-button:hover {
+  background: #ffe1cc;
+}
+
+/* =========================================
+   TWIGGY GENIE - DARK PREMIUM GLASS THEME
+   ========================================= */
+
+:root {
+  color: #f1f5f2;
+  background: #080e0b;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: #080e0b;
+}
+
+.app {
+  width: 100%;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  gap: 0;
+  color: #f1f5f2;
+  background:
+    radial-gradient(ellipse at 75% 10%, rgba(16,185,129,.12), transparent 38%),
+    radial-gradient(ellipse at 35% 90%, rgba(16,185,129,.07), transparent 35%),
+    #080e0b;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  position: relative;
+  z-index: 5;
+  width: 265px;
+  height: 100%;
+  min-height: 0;
+  flex-shrink: 0;
+  overflow-y: auto;
+  background: rgba(15, 25, 20, .82);
+  border-right: 1px solid rgba(255,255,255,.09);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+.brand h2 {
+  color: #f8faf9;
+}
+
+.brand h2 span {
+  color: #34d399;
+}
+
+.new-chat {
+  background: linear-gradient(120deg, #047857, #059669);
+  border: 1px solid rgba(52,211,153,.35);
+  border-radius: 13px;
+}
+
+.new-chat:hover {
+  background: #059669;
+}
+
+.sidebar-section > p {
+  color: #6ee7b7;
+}
+
+.sidebar-link {
+  color: #bdc9c1;
+  border: 1px solid transparent;
+  transition: .2s ease;
+}
+
+.sidebar-link:hover {
+  color: white;
+  background: rgba(52,211,153,.10);
+  border-color: rgba(52,211,153,.16);
+}
+
+.sidebar-bottom {
+  border-color: rgba(255,255,255,.10);
+}
+
+.avatar {
+  background: linear-gradient(135deg, #34d399, #a3e635);
+  color: #07120c;
+}
+
+/* MAIN LAYOUT */
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* STICKY TOP NAVIGATION */
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 76px;
+  min-height: 76px;
+  flex-shrink: 0;
+  background: rgba(10, 18, 14, .82);
+  border-bottom: 1px solid rgba(255,255,255,.09);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+}
+
+.topbar > div {
+  color: #aabbb0;
+}
+
+.status-dot {
+  background: #34d399;
+  box-shadow: 0 0 12px rgba(52,211,153,.7);
+}
+
+.cart-button {
+  color: #e5f5eb;
+  background: rgba(255,255,255,.07);
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 12px;
+}
+
+.cart-button:hover {
+  background: rgba(52,211,153,.13);
+  border-color: #34d399;
+}
+
+/* SCROLLABLE CONVERSATION AREA */
+
+.welcome {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 48px 30px 35px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #315c47 transparent;
+}
+
+.welcome::-webkit-scrollbar {
+  width: 7px;
+}
+
+.welcome::-webkit-scrollbar-thumb {
+  background: #315c47;
+  border-radius: 20px;
+}
+
+.welcome-badge {
+  color: #6ee7b7;
+  background: rgba(16,185,129,.10);
+  border: 1px solid rgba(52,211,153,.20);
+}
+
+.welcome h1 {
+  color: #f4faf6;
+}
+
+.welcome h1 span {
+  color: #34d399;
+}
+
+.welcome > p {
+  color: #a0b0a6;
+}
+
+/* GLASS CHAT CARDS */
+
+.genie-avatar,
+.message-avatar {
+  background: linear-gradient(145deg, rgba(52,211,153,.18), rgba(255,255,255,.05));
+  border: 1px solid rgba(52,211,153,.18);
+}
+
+.chat-message,
+.message-bubble {
+  background: rgba(255,255,255,.055);
+  border: 1px solid rgba(255,255,255,.11);
+  box-shadow: 0 12px 35px rgba(0,0,0,.16);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.chat-message strong {
+  color: #6ee7b7;
+}
+
+.chat-message p,
+.message-bubble p {
+  color: #d1ddd5;
+}
+
+.message-bubble small {
+  color: #8ca397;
+}
+
+.message-row.user .message-bubble {
+  background: rgba(16,185,129,.13);
+  border-color: rgba(52,211,153,.24);
+}
+
+/* FOOD CARDS */
+
+.food-card {
+  background: rgba(255,255,255,.055);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 16px;
+  color: #f1f5f2;
+  backdrop-filter: blur(16px);
+}
+
+.food-card-info h4,
+.food-card-info strong {
+  color: #6ee7b7;
+}
+
+.food-card-info p {
+  color: #aabbb0;
+}
+
+.add-cart-button {
+  background: linear-gradient(120deg, #047857, #10b981);
+  color: white;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+.add-cart-button:hover:not(:disabled) {
+  filter: brightness(1.15);
+}
+
+/* SUGGESTIONS */
+
+.suggestions h3 {
+  color: #6ee7b7;
+}
+
+.suggestion-list button {
+  color: #d7e5dc;
+  background: rgba(255,255,255,.055);
+  border: 1px solid rgba(255,255,255,.12);
+  backdrop-filter: blur(12px);
+}
+
+.suggestion-list button:hover {
+  background: rgba(16,185,129,.14);
+  border-color: rgba(52,211,153,.5);
+  color: white;
+}
+
+/* FIXED CHAT INPUT DOCK */
+
+.chat-dock {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  flex-shrink: 0;
+  padding: 14px 25px 12px;
+  background: rgba(8,14,11,.94);
+  border-top: 1px solid rgba(255,255,255,.09);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+.input-area {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto 8px;
+  background: rgba(255,255,255,.075);
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 17px;
+  box-shadow: 0 10px 35px rgba(0,0,0,.24);
+}
+
+.input-area:focus-within {
+  border-color: #34d399;
+  box-shadow: 0 0 0 3px rgba(52,211,153,.10);
+}
+
+.input-area input {
+  color: white;
+}
+
+.input-area input::placeholder {
+  color: #8b9b91;
+}
+
+.input-area > button:last-child {
+  background: linear-gradient(135deg, #059669, #10b981);
+  color: white;
+}
+
+.voice-button,
+.speak-button {
+  color: #6ee7b7;
+  background: rgba(16,185,129,.12);
+  border: 1px solid rgba(52,211,153,.25);
+}
+
+.disclaimer {
+  display: block;
+  max-width: 760px;
+  margin: 0 auto;
+  color: #819187;
+  text-align: center;
+}
+
+/* DARK CHECKOUT */
+
+.checkout-panel {
+  color: #e5eee8;
+  background: rgba(19,31,24,.96);
+  border: 1px solid rgba(255,255,255,.12);
+  box-shadow: 0 15px 45px rgba(0,0,0,.25);
+}
+
+.checkout-panel h2,
+.checkout-panel h3 {
+  color: #6ee7b7;
+}
+
+.checkout-panel > p,
+.checkout-restaurant p,
+.checkout-total p,
+.checkout-panel label {
+  color: #bdcbc2;
+}
+
+.checkout-restaurant,
+.checkout-total {
+  background: rgba(255,255,255,.045);
+  border: 1px solid rgba(255,255,255,.09);
+}
+
+.checkout-panel > input {
+  color: white;
+  background: rgba(0,0,0,.25);
+  border-color: rgba(255,255,255,.14);
+}
+
+.checkout-panel > input::placeholder {
+  color: #84948a;
+}
+
+.checkout-panel label input {
+  accent-color: #10b981;
+}
+
+.checkout-panel button:not(.confirm-order-button) {
+  color: #dce9e0;
+  background: rgba(255,255,255,.07);
+  border-color: rgba(255,255,255,.15);
+}
+
+.confirm-order-button {
+  background: linear-gradient(120deg, #047857, #10b981);
+}
+
+@media (max-width: 760px) {
+  .sidebar {
+    width: 75px;
+  }
+
+  .chat-dock {
+    padding: 10px 12px;
+  }
+
+  .welcome {
+    padding: 30px 15px;
+  }
+
+  .topbar {
+    padding: 0 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .message-bubble {
+    max-width: 90%;
+  }
+
+  .input-area {
+    padding-left: 12px;
+  }
+}
+
+/* =================================
+   TWIGGY GENIE THEME SYSTEM
+================================= */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --page-bg: #080e0b;
+  --panel-bg: #131f18;
+  --card-bg: rgba(255,255,255,.045);
+  --text-main: #e5eee8;
+  --text-muted: #a4b5aa;
+  --border-color: rgba(255,255,255,.12);
+  --input-bg: rgba(0,0,0,.25);
+  --accent: #10b981;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --page-bg: #faf9f5;
+  --panel-bg: #ffffff;
+  --card-bg: #f1f5ef;
+  --text-main: #24352c;
+  --text-muted: #65756b;
+  --border-color: #dce5dc;
+  --input-bg: #ffffff;
+  --accent: #059669;
+}
+
+/* Main page */
+[data-theme] body,
+html[data-theme] {
+  background: var(--page-bg);
+  color: var(--text-main);
+}
+
+[data-theme] .app,
+[data-theme] .main-content {
+  background: var(--page-bg);
+  color: var(--text-main);
+}
+
+/* Navbar */
+[data-theme] .topbar {
+  background: var(--panel-bg);
+  color: var(--text-main);
+  border-bottom: 1px solid var(--border-color);
+}
+
+[data-theme] .topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Theme button */
+.theme-toggle {
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-main);
+  cursor: pointer;
+  font-weight: 600;
+  transition: .2s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+/* Sidebar */
+[data-theme="light"] .sidebar {
+  background: #f0f4ed;
+  color: var(--text-main);
+  border-right: 1px solid var(--border-color);
+}
+
+[data-theme="light"] .sidebar * {
+  color: var(--text-main);
+}
+
+/* Welcome section */
+[data-theme] .welcome h1,
+[data-theme] .welcome h2,
+[data-theme] .welcome h3,
+[data-theme] .welcome strong {
+  color: var(--text-main);
+}
+
+[data-theme] .welcome p,
+[data-theme] .disclaimer {
+  color: var(--text-muted);
+}
+
+/* Chat and food cards */
+[data-theme="light"] .chat-message,
+[data-theme="light"] .message-bubble,
+[data-theme="light"] .food-card,
+[data-theme="light"] .checkout-panel,
+[data-theme="light"] .checkout-restaurant,
+[data-theme="light"] .checkout-total {
+  background: var(--panel-bg);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 5px 20px rgba(25,50,35,.06);
+}
+
+[data-theme="light"] .message-bubble p,
+[data-theme="light"] .food-card p,
+[data-theme="light"] .checkout-panel p,
+[data-theme="light"] .checkout-panel label {
+  color: var(--text-muted);
+}
+
+/* Input area */
+[data-theme="light"] .input-area {
+  background: var(--panel-bg);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 5px 25px rgba(25,50,35,.08);
+}
+
+[data-theme="light"] .input-area input,
+[data-theme="light"] .checkout-panel > input {
+  background: var(--input-bg);
+  color: var(--text-main);
+  border-color: var(--border-color);
+}
+
+[data-theme="light"] .input-area input::placeholder {
+  color: #87958b;
+}
+
+/* Suggestions and secondary buttons */
+[data-theme="light"] .suggestion,
+[data-theme="light"] .checkout-panel button:not(.confirm-order-button) {
+  background: #edf4ed;
+  color: #24513c;
+  border: 1px solid #d5e5d8;
+}
+
+/* Checkout */
+[data-theme="light"] .checkout-panel h2,
+[data-theme="light"] .checkout-panel h3 {
+  color: #047857;
+}
+
+[data-theme="light"] .checkout-panel > input::placeholder {
+  color: #87958b;
+}
+
+/* Smooth theme transition */
+[data-theme] .app,
+[data-theme] .sidebar,
+[data-theme] .topbar,
+[data-theme] .welcome,
+[data-theme] .chat-message,
+[data-theme] .input-area,
+[data-theme] .checkout-panel {
+  transition: background .25s ease, color .25s ease, border-color .25s ease;
+}
+
+/* =========================================
+   FINAL DARK & LIGHT MODE VISIBILITY FIX
+========================================= */
+
+/* LIGHT MODE */
+[data-theme="light"] body,
+[data-theme="light"] #root,
+[data-theme="light"] .app,
+[data-theme="light"] .main-content,
+[data-theme="light"] .welcome,
+[data-theme="light"] .chat-dock {
+  background: #faf9f5 !important;
+  color: #24352c !important;
+}
+
+/* Bottom chat box */
+[data-theme="light"] .chat-dock .input-area {
+  background: #ffffff !important;
+  border: 1px solid #dce5dc !important;
+  box-shadow: 0 5px 25px rgba(25,50,35,.09) !important;
+}
+
+[data-theme="light"] .input-area input {
+  background: transparent !important;
+  color: #24352c !important;
+  -webkit-text-fill-color: #24352c !important;
+  border: none !important;
+}
+
+[data-theme="light"] .input-area input::placeholder {
+  color: #7b897f !important;
+  -webkit-text-fill-color: #7b897f !important;
+}
+
+[data-theme="light"] .chat-dock .disclaimer {
+  color: #65756b !important;
+}
+
+/* All text in light mode */
+[data-theme="light"] .welcome h1,
+[data-theme="light"] .welcome h2,
+[data-theme="light"] .welcome h3,
+[data-theme="light"] .welcome strong,
+[data-theme="light"] .welcome span,
+[data-theme="light"] .conversation,
+[data-theme="light"] .message-row,
+[data-theme="light"] .message-bubble,
+[data-theme="light"] .food-card,
+[data-theme="light"] .checkout-panel,
+[data-theme="light"] .sidebar,
+[data-theme="light"] .sidebar-link {
+  color: #24352c !important;
+}
+
+/* Light mode buttons */
+[data-theme="light"] .theme-toggle {
+  background: #edf4ed !important;
+  color: #24513c !important;
+  border-color: #d5e5d8 !important;
+}
+
+[data-theme="light"] .cart-button {
+  color: white !important;
+}
+
+/* Dark mode bottom chat */
+[data-theme="dark"] .chat-dock .input-area {
+  background: #131f18 !important;
+  border: 1px solid rgba(255,255,255,.14) !important;
+}
+
+[data-theme="dark"] .input-area input {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+[data-theme="dark"] .chat-dock .disclaimer {
+  color: #a4b5aa !important;
+}
+
+/* Logout visibility in desktop and dark mode */
+[data-theme="dark"] .sidebar-bottom {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+[data-theme="dark"] .sidebar-bottom .sidebar-link {
+  display: flex !important;
+  visibility: visible !important;
+  color: #e5eee8 !important;
+  background: transparent;
+}
+
+/* Keep logout readable in light mode too */
+[data-theme="light"] .sidebar-bottom .sidebar-link {
+  display: flex !important;
+  visibility: visible !important;
+  color: #24352c !important;
+}
+
+/* Mobile: preserve logout visibility */
+@media (max-width: 760px) {
+  .sidebar-bottom .sidebar-link {
+    display: flex !important;
+    font-size: 11px !important;
+    padding: 10px 4px !important;
+    justify-content: center;
+  }
+}
+.weather-card {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto 28px;
+  padding: 22px;
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  background: var(--panel-bg);
+  color: var(--text-main);
+}
+
+.weather-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.weather-heading h2 {
+  font-size: 19px;
+  margin: 0;
+}
+
+.weather-heading span,
+.weather-info p,
+.weather-info small {
+  color: var(--text-muted);
+}
+
+.weather-info {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 20px 0;
+}
+
+.weather-icon {
+  font-size: 48px;
+}
+
+.weather-info h3 {
+  font-size: 30px;
+  margin: 0;
+}
+
+.weather-info p {
+  margin: 4px 0;
+}
+
+.weather-suggestion {
+  font-weight: 600;
+}
+
+.weather-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.weather-keywords button {
+  padding: 9px 15px;
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-main);
+  cursor: pointer;
+}
+
+.weather-keywords button:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: white;
+}
+
+/* =====================================
+   TWIGGY GENIE - LOGIN MATCHING THEME
+===================================== */
+
+[data-theme="light"] {
+  color-scheme: light;
+  --page-bg: #fbf8f0;
+  --panel-bg: #ffffff;
+  --card-bg: #fffaf1;
+  --text-main: #173c2c;
+  --text-muted: #657568;
+  --border-color: #e8dfd0;
+  --input-bg: #ffffff;
+  --accent: #24583e;
+  --warm-accent: #e99a48;
+}
+
+[data-theme="light"] body,
+[data-theme="light"] #root,
+[data-theme="light"] .app,
+[data-theme="light"] .main-content,
+[data-theme="light"] .welcome {
+  background: #fbf8f0 !important;
+  color: #173c2c !important;
+}
+
+[data-theme="light"] .sidebar,
+[data-theme="light"] .topbar {
+  background: #173c2c !important;
+  color: #ffffff !important;
+}
+
+[data-theme="light"] .sidebar * ,
+[data-theme="light"] .topbar * {
+  color: #ffffff;
+}
+
+[data-theme="light"] .weather-card,
+[data-theme="light"] .food-card,
+[data-theme="light"] .checkout-panel {
+  background: #ffffff !important;
+  color: #173c2c !important;
+  border: 1px solid #e8dfd0;
+}
+
+[data-theme="light"] .chat-dock .input-area {
+  background: #ffffff !important;
+  border: 1px solid #e8dfd0 !important;
+}
+
+[data-theme="light"] .input-area input {
+  color: #173c2c !important;
+  -webkit-text-fill-color: #173c2c !important;
+}
+
+[data-theme="light"] .input-area input::placeholder {
+  color: #85877f !important;
+}
+
+[data-theme="light"] .theme-toggle,
+[data-theme="light"] .weather-keywords button {
+  background: #fff0df !important;
+  color: #173c2c !important;
+  border-color: #e99a48 !important;
+}
+
+[data-theme="light"] .cart-button {
+  background: #173c2c !important;
+  color: #ffffff !important;
+}
+
+[data-theme="light"] .welcome h1,
+[data-theme="light"] .welcome h2,
+[data-theme="light"] .welcome h3,
+[data-theme="light"] .welcome p,
+[data-theme="light"] .welcome strong {
+  color: #173c2c;
+}
+
+[data-theme="light"] .chat-dock .disclaimer {
+  color: #657568 !important;
+}
+
+/* TWIGGY GENIE - FOOD PHOTO HOMEPAGE BACKGROUND */
+
+.main-content {
+  background:
+    linear-gradient(
+      rgba(15, 39, 27, 0.72),
+      rgba(15, 39, 27, 0.82)
+    ),
+    url("https://images.unsplash.com/photo-1680359873864-43e89bf248ac?auto=format&fit=crop&w=1800&q=85")
+    center center / cover fixed no-repeat !important;
+}
+
+/* Keep the chat area readable */
+.welcome {
+  background: transparent !important;
+}
+
+.weather-card {
+  background: rgba(255, 255, 255, 0.94) !important;
+  color: #173c2c !important;
+  backdrop-filter: blur(8px);
+}
+
+.chat-dock .input-area {
+  background: rgba(255, 255, 255, 0.96) !important;
+}
+
+/* Keep text readable */
+[data-theme="light"] .welcome {
+  color: white !important;
+}
+
+[data-theme="light"] .welcome h1,
+[data-theme="light"] .welcome h2,
+[data-theme="light"] .welcome p {
+  color: white;
+}
+
+.main-content {
+  background:
+    linear-gradient(
+      rgba(12, 27, 19, 0.48),
+      rgba(12, 27, 19, 0.65)
+    ),
+    url("https://shawa-foods.de/assets/images/story_feast.webp")
+    center center / cover no-repeat fixed !important;
+}
+
+
+/* ==========================================
+   TWIGGY GENIE - FINAL FOOD PHOTO DESIGN
+========================================== */
+
+/* DARK MODE BACKGROUND */
+html[data-theme="dark"] .main-content {
+  background-image:
+    linear-gradient(
+      rgba(8, 18, 12, 0.52),
+      rgba(8, 18, 12, 0.66)
+    ),
+    url("https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=2000&q=90") !important;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* LIGHT MODE BACKGROUND */
+html[data-theme="light"] .main-content {
+  background-image:
+    linear-gradient(
+      rgba(251, 248, 240, 0.58),
+      rgba(251, 248, 240, 0.68)
+    ),
+    url("https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=2000&q=90") !important;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* NAVBAR - SHOW BACKGROUND THROUGH IT */
+html[data-theme] .topbar {
+  background: rgba(23, 60, 44, 0.48) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.18);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+html[data-theme] .topbar > div {
+  color: #ffffff !important;
+}
+
+html[data-theme] .cart-button {
+  background: rgba(255,255,255,0.15) !important;
+  color: white !important;
+  border-color: rgba(255,255,255,0.3) !important;
+}
+
+html[data-theme] .theme-toggle {
+  background: rgba(255,255,255,0.15) !important;
+  color: white !important;
+  border-color: rgba(255,255,255,0.3) !important;
+}
+
+/* TRANSPARENT CONTENT AREA */
+html[data-theme] .welcome {
+  background: transparent !important;
+}
+
+/* DARK MODE TEXT */
+html[data-theme="dark"] .welcome h1,
+html[data-theme="dark"] .welcome h2,
+html[data-theme="dark"] .welcome h3,
+html[data-theme="dark"] .welcome p,
+html[data-theme="dark"] .welcome strong {
+  color: #ffffff !important;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+html[data-theme="dark"] .welcome h1 span {
+  color: #ffb45e !important;
+}
+
+/* LIGHT MODE TEXT */
+html[data-theme="light"] .welcome h1,
+html[data-theme="light"] .welcome h2,
+html[data-theme="light"] .welcome h3,
+html[data-theme="light"] .welcome p,
+html[data-theme="light"] .welcome strong {
+  color: #173c2c !important;
+  text-shadow: 0 1px 3px rgba(255,255,255,0.5);
+}
+
+html[data-theme="light"] .welcome h1 span {
+  color: #d8792d !important;
+}
+
+/* WEATHER CARD - DARK MODE */
+html[data-theme="dark"] .weather-card {
+  background: rgba(12, 27, 19, 0.88) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(15px);
+}
+
+html[data-theme="dark"] .weather-card h2,
+html[data-theme="dark"] .weather-card h3,
+html[data-theme="dark"] .weather-card p,
+html[data-theme="dark"] .weather-card span,
+html[data-theme="dark"] .weather-card small {
+  color: #ffffff !important;
+}
+
+/* WEATHER CARD - LIGHT MODE */
+html[data-theme="light"] .weather-card {
+  background: rgba(255, 255, 255, 0.94) !important;
+  color: #173c2c !important;
+  border: 1px solid #e8dfd0;
+  backdrop-filter: blur(15px);
+}
+
+html[data-theme="light"] .weather-card h2,
+html[data-theme="light"] .weather-card h3,
+html[data-theme="light"] .weather-card p,
+html[data-theme="light"] .weather-card span,
+html[data-theme="light"] .weather-card small {
+  color: #173c2c !important;
+}
+
+/* CHAT INPUT - BOTH THEMES */
+html[data-theme] .chat-dock {
+  background: rgba(12, 27, 19, 0.85) !important;
+  backdrop-filter: blur(18px);
+}
+
+html[data-theme] .chat-dock .input-area {
+  background: rgba(255,255,255,0.96) !important;
+}
+
+html[data-theme] .chat-dock .input-area input {
+  color: #173c2c !important;
+  -webkit-text-fill-color: #173c2c !important;
+}
+
+html[data-theme] .chat-dock .input-area input::placeholder {
+  color: #85877f !important;
+}
+
+html[data-theme] .chat-dock .disclaimer {
+  color: #ffffff !important;
+}
+
+/* KEEP WEATHER SUGGESTION BUTTONS VISIBLE */
+html[data-theme] .weather-keywords button {
+  background: #173c2c !important;
+  color: white !important;
+  border: 1px solid #e99a48;
+}
+
+html[data-theme] .weather-keywords button:hover {
+  background: #24583e !important;
+}
+
+/* MOBILE BACKGROUND */
+@media (max-width: 760px) {
+  html[data-theme] .main-content {
+    background-attachment: scroll;
+  }
+}
+/* ==========================================
+   LIGHT MODE VISIBILITY FIX
+   Does not affect the login page
+========================================== */
+
+html[data-theme="light"] .main-content {
+  background:
+    linear-gradient(
+      rgba(251, 248, 240, 0.88),
+      rgba(251, 248, 240, 0.92)
+    ),
+    url("https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=2000&q=90") center / cover fixed !important;
+  color: #173c2c !important;
+}
+
+/* NAVBAR */
+html[data-theme="light"] .topbar {
+  background: #fbf8f0 !important;
+  color: #173c2c !important;
+  border-bottom: 1px solid #ded6c7 !important;
+  backdrop-filter: none !important;
+}
+
+html[data-theme="light"] .topbar * {
+  color: #173c2c !important;
+}
+
+html[data-theme="light"] .topbar button {
+  background: #24583e !important;
+  color: #ffffff !important;
+  border: 1px solid #24583e !important;
+}
+
+html[data-theme="light"] .topbar button * {
+  color: #ffffff !important;
+}
+
+/* SIDEBAR */
+html[data-theme="light"] .sidebar {
+  background: #fbf8f0 !important;
+  color: #173c2c !important;
+  border-right: 1px solid #ded6c7 !important;
+}
+
+html[data-theme="light"] .sidebar * {
+  color: #173c2c !important;
+}
+
+html[data-theme="light"] .sidebar button:hover,
+html[data-theme="light"] .sidebar-link:hover {
+  background: #e9e3d6 !important;
+}
+
+/* WELCOME SECTION */
+html[data-theme="light"] .welcome,
+html[data-theme="light"] .welcome * {
+  color: #173c2c !important;
+}
+
+html[data-theme="light"] .welcome h1 span {
+  color: #d8792d !important;
+}
+
+/* WEATHER CARD */
+html[data-theme="light"] .weather-card {
+  background: #ffffff !important;
+  color: #173c2c !important;
+  border: 1px solid #e2d8c8 !important;
+  box-shadow: 0 4px 18px rgba(23, 60, 44, 0.10) !important;
+}
+
+html[data-theme="light"] .weather-card * {
+  color: #173c2c !important;
+}
+
+html[data-theme="light"] .weather-keywords button {
+  background: #24583e !important;
+  color: #ffffff !important;
+  border: 1px solid #e99a48 !important;
+}
+
+/* CHAT AREA */
+html[data-theme="light"] .chat-dock {
+  background: #fbf8f0 !important;
+  border-top: 1px solid #ded6c7 !important;
+}
+
+html[data-theme="light"] .chat-dock .input-area {
+  background: #ffffff !important;
+  border: 1px solid #cfc5b4 !important;
+}
+
+html[data-theme="light"] .chat-dock input,
+html[data-theme="light"] .chat-dock textarea {
+  color: #173c2c !important;
+  -webkit-text-fill-color: #173c2c !important;
+  background: #ffffff !important;
+}
+
+html[data-theme="light"] .chat-dock input::placeholder,
+html[data-theme="light"] .chat-dock textarea::placeholder {
+  color: #777777 !important;
+  -webkit-text-fill-color: #777777 !important;
+}
+
+html[data-theme="light"] .chat-dock .disclaimer {
+  color: #555555 !important;
+}
+
+/* CHAT MESSAGES */
+html[data-theme="light"] .message,
+html[data-theme="light"] .message-content {
+  color: #173c2c !important;
+}
+
+/* GENERAL BUTTONS */
+html[data-theme="light"] .main-content button {
+  cursor: pointer;
+}
+
+html[data-theme="light"] .main-content button:not(.weather-keywords button) {
+  color: #173c2c;
+}
+
+/* KEEP ICONS VISIBLE */
+html[data-theme="light"] .main-content svg {
+  color: #173c2c;
+}
+/* ==========================================
+   LIGHT MODE - VISIBLE THALI BACKGROUND
+========================================== */
+
+html[data-theme="light"] .main-content {
+  background-image:
+    linear-gradient(
+      rgba(251, 248, 240, 0.30),
+      rgba(251, 248, 240, 0.48)
+    ),
+    url("https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=2000&q=90") !important;
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Navbar with the same food photograph */
+html[data-theme="light"] .topbar {
+  background:
+    linear-gradient(
+      rgba(251, 248, 240, 0.25),
+      rgba(251, 248, 240, 0.25)
+    ),
+    url("https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=2000&q=90")
+    center 45% / cover no-repeat !important;
+
+  border-bottom: 1px solid rgba(23, 60, 44, 0.2) !important;
+}
+
+/* Keep text readable */
+html[data-theme="light"] .welcome h1,
+html[data-theme="light"] .welcome h2,
+html[data-theme="light"] .welcome h3,
+html[data-theme="light"] .welcome p {
+  color: #173c2c !important;
+  text-shadow: 0 1px 3px rgba(255,255,255,0.85);
+}
+
+/* Keep weather card readable */
+html[data-theme="light"] .weather-card {
+  background: rgba(255,255,255,0.88) !important;
+}
+/* BLURRED FOOD IMAGE IN NAVBAR - BOTH THEMES */
+html[data-theme="light"] .topbar,
+html[data-theme="dark"] .topbar {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+/* Blur only the background, not navbar text or buttons */
+html[data-theme="light"] .topbar::before,
+html[data-theme="dark"] .topbar::before {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  background-image:
+    url("https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=2000&q=90");
+  background-position: center 45%;
+  background-size: cover;
+  filter: blur(7px);
+  transform: scale(1.04);
+  z-index: -2;
+}
+
+html[data-theme="light"] .topbar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(251, 248, 240, 0.48);
+  z-index: -1;
+  pointer-events: none;
+}
+
+html[data-theme="dark"] .topbar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 18, 12, 0.48);
+  z-index: -1;
+  pointer-events: none;
+}
+/* TODAY'S PICKS */
+.todays-picks {
+  margin: 28px 0;
+  padding: 22px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.92);
+  border: 1px solid #e8dfd0;
+  box-shadow: 0 5px 20px rgba(23,60,44,0.08);
+}
+
+.picks-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.picks-heading h2 {
+  color: #173c2c;
+  margin: 0 0 5px;
+}
+
+.picks-heading p {
+  color: #777;
+  margin: 0;
+}
+
+.picks-tag {
+  color: #24583e;
+  background: #e7f0e7;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.picks-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.pick-card {
+  overflow: hidden;
+  border-radius: 15px;
+  background: #fff;
+  border: 1px solid #e8dfd0;
+  transition: transform 0.2s ease;
+}
+
+.pick-card:hover {
+  transform: translateY(-4px);
+}
+
+.pick-card img {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+  display: block;
+}
+
+.pick-info {
+  padding: 14px;
+}
+
+.pick-info h3 {
+  color: #173c2c;
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+.pick-info p {
+  color: #777;
+  font-size: 13px;
+  margin: 0 0 14px;
+}
+
+.pick-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pick-bottom strong {
+  color: #173c2c;
+  font-size: 18px;
+}
+
+.pick-bottom button {
+  background: #24583e;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.pick-bottom button:hover {
+  background: #173c2c;
+}
+
+@media (max-width: 760px) {
+  .picks-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .picks-heading {
+    flex-wrap: wrap;
+  }
+}
+/* ==========================================
+   TODAY'S PICKS - DARK MODE FIX
+========================================== */
+
+html[data-theme="dark"] .todays-picks {
+  background: rgba(12, 27, 19, 0.94) !important;
+  border: 1px solid rgba(255,255,255,0.15);
+  box-shadow: 0 5px 22px rgba(0,0,0,0.3);
+}
+
+html[data-theme="dark"] .picks-heading h2 {
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .picks-heading p {
+  color: #d1d8d1 !important;
+}
+
+html[data-theme="dark"] .picks-tag {
+  background: #24583e !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .pick-card {
+  background: #1b3025 !important;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+html[data-theme="dark"] .pick-info h3 {
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .pick-info p {
+  color: #c4cec5 !important;
+}
+
+html[data-theme="dark"] .pick-bottom strong {
+  color: #ffb45e !important;
+}
+
+html[data-theme="dark"] .pick-bottom button {
+  background: #e99a48 !important;
+  color: #173c2c !important;
+}
+
+html[data-theme="dark"] .pick-bottom button:hover {
+  background: #ffb45e !important;
+}
+/* ORDERS PAGE */
+
+.orders-page {
+  padding: 30px;
+  max-width: 1050px;
+  width: 100%;
+  margin: 0 auto;
+  overflow-y: auto;
+}
+
+.orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.orders-header h1 {
+  color: var(--text-primary, inherit);
+  margin-bottom: 8px;
+}
+
+.orders-header p {
+  color: var(--text-secondary, #888);
+}
+
+.orders-header button,
+.orders-empty button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #24583e;
+  color: white;
+  cursor: pointer;
+}
+
+.orders-list {
+  display: grid;
+  gap: 18px;
+}
+
+.order-card {
+  padding: 22px;
+  border-radius: 16px;
+  background: var(--card-bg, rgba(128,128,128,0.12));
+  border: 1px solid var(--border-color, rgba(128,128,128,0.2));
+}
+
+.order-card-header,
+.order-card-footer,
+.order-items p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.order-card-header h3 {
+  margin-bottom: 6px;
+}
+
+.order-status {
+  background: #24583e;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.order-items {
+  margin: 20px 0;
+}
+
+.order-items p {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-color, rgba(128,128,128,0.2));
+}
+
+.order-card-footer {
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color, rgba(128,128,128,0.2));
+}
+
+.orders-message,
+.orders-error,
+.orders-empty {
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.orders-error {
+  color: #e05252;
+}
+
+.orders-empty h2 {
+  margin-bottom: 10px;
+}
+
+.orders-empty p {
+  margin-bottom: 20px;
+}
