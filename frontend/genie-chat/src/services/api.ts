@@ -1,5 +1,7 @@
 ﻿
-const API_BASE_URL = "http://localhost:5000/api";
+const API_BASE_URL = (
+  import.meta.env.VITE_API_BASE_URL || "http://localhost:5000"
+).replace(/\/$/, "") + "/api";
 const AUTH_TOKEN_KEY = "twiggy_genie_auth_token";
 const USER_KEY = "twiggy_genie_user";
 
